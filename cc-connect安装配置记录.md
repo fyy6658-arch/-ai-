@@ -88,10 +88,10 @@ Error: parse config: incompatible types: TOML value has type []any; destination 
 ```toml
 [[projects]]
 name = "my-project"
-admin_from = "o9cq809Mip9hTlIPlZvJM0wBt0OQ@im.wechat"
+admin_from = "your_user_id@im.wechat"
 
 [projects.platforms.options]
-allow_from = "o9cq809Mip9hTlIPlZvJM0wBt0OQ@im.wechat"
+allow_from = "your_user_id@im.wechat"
 ```
 
 用户 ID 从 cc-connect 的运行日志中获取（发条微信消息即可看到）。
@@ -169,7 +169,7 @@ level = "info"
 
 [[projects]]
 name = "my-project"
-admin_from = "o9cq809Mip9hTlIPlZvJM0wBt0OQ@im.wechat"
+admin_from = "your_user_id@im.wechat"
 show_context_indicator = false
 
 [projects.display]
@@ -192,7 +192,7 @@ type = "weixin"
 token = "xxxxxxxxxxxxxxxxxxxxxxxx"
 base_url = "https://ilinkai.weixin.qq.com"
 account_id = "xxxxxxxxxxxxxxxx"
-allow_from = "o9cq809Mip9hTlIPlZvJM0wBt0OQ@im.wechat"
+allow_from = "your_user_id@im.wechat"
 ```
 
 ### C:\Users\Asus\.claude\settings.json（关键新增项）
